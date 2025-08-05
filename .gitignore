@@ -1,0 +1,126 @@
+# ===============================================
+# MOYAMOYA DISEASE DETECTION - MINIMAL PROFESSIONAL REPO
+# Only core project files for interview/professional review
+# ===============================================
+
+# ===================
+# EXCLUDE ALL PERSONAL/SENSITIVE FILES
+# ===================
+
+# Personal system files
+.qodo/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ===================
+# EXCLUDE ALL MEDICAL DATA (PRIVACY)
+# ===================
+# All medical images - too large and privacy concerns
+"Magnetic Resonance (MR) Brain"/*
+"Magnetic Resonance (MR) Spine"/*
+"Moyamoya Disease with Intraventricular Hemorrhage"/*
+"Myositis Ossificans Progressiva"/*
+"Optic Glioma"/*
+
+# ===================
+# EXCLUDE LARGE MODEL FILES
+# ===================
+# Model weights are too large for GitHub (70MB+ each)
+outputs/
+*.pth
+*.pt
+*.pkl
+*.h5
+
+# Training results and plots
+*.png
+*.jpg
+*.jpeg
+*.csv
+*.json
+*.log
+
+# ===================
+# EXCLUDE EXTRA DOCUMENTATION
+# ===================
+# Keep only essential docs, exclude extras
+DEPLOYMENT_SUCCESS.md
+IMPLEMENTATION_SUMMARY.md
+NEXT_STEPS.md
+SUCCESS_REPORT.md
+TRAINING_GUIDE.md
+
+# ===================
+# EXCLUDE DUPLICATE/ALTERNATIVE CODE FILES
+# ===================
+# Keep only core working files
+api.py
+comprehensive_test.py
+evaluate.py
+evaluate_production.py
+main.py
+production_api.py
+production_train.py
+simple_api.py
+simple_train.py
+system_check.py
+test_core.py
+test_system.py
+train.py
+
+# ===================
+# KEEP ONLY THESE ESSENTIAL FILES:
+# ===================
+# Core Documentation:
+# - README.md (project overview)
+# - QUICK_START.md (setup guide)
+# - requirements.txt (dependencies)
+
+# Core Code Files:
+# - model.py (neural network architecture)
+# - ultra_simple_api.py (production API)
+# - ultra_simple_train.py (training script)
+# - improved_train.py (advanced training)
+# - quick_boost.py (accuracy improvement)
+# - data_loader.py (data processing)
+# - dataset.py (dataset handling)
+# - config.py (configuration)
+
+# License:
+# - LICENSE (if exists)
